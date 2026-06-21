@@ -1,0 +1,13 @@
+[
+  {
+    "record_id": "REC001",
+    "appointment_id": "APT003",
+    "patient_id": "BN001",
+    "doctor_id": "BS001",
+    "date": "23/06/2026",
+    "symptoms": "Tức ngực",
+    "diagnosis": "Viêm não",
+    "notes": "Uống thuốc đầy đủ",
+    "prescription": ""
+  }
+]

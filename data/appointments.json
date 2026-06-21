@@ -1,0 +1,56 @@
+[
+  {
+    "appointment_id": "APT001",
+    "patient_id": "BN001",
+    "doctor_id": "BS001",
+    "date": "26/05/2025",
+    "time_slot": "08:00",
+    "symptoms": "Đau ngực",
+    "status": "cancelled"
+  },
+  {
+    "appointment_id": "APT002",
+    "patient_id": "BN001",
+    "doctor_id": "BS001",
+    "date": "12/02/2025",
+    "time_slot": "08:00",
+    "symptoms": "đau đầu",
+    "status": "pending"
+  },
+  {
+    "appointment_id": "APT003",
+    "patient_id": "BN001",
+    "doctor_id": "BS001",
+    "date": "23/06/2026",
+    "time_slot": "08:30",
+    "symptoms": "Tức ngực",
+    "status": "completed"
+  },
+  {
+    "appointment_id": "APT004",
+    "patient_id": "BN002",
+    "doctor_id": "BS001",
+    "date": "23/06/2026",
+    "time_slot": "08:00",
+    "symptoms": "Tức ngực",
+    "status": "pending"
+  },
+  {
+    "appointment_id": "APT005",
+    "patient_id": "BN002",
+    "doctor_id": "BS001",
+    "date": "23/06/2026",
+    "time_slot": "09:00",
+    "symptoms": "tức ngực",
+    "status": "pending"
+  },
+  {
+    "appointment_id": "APT006",
+    "patient_id": "BN001",
+    "doctor_id": "BS001",
+    "date": "26/05/2025",
+    "time_slot": "08:30",
+    "symptoms": "đau đầu",
+    "status": "pending"
+  }
+]

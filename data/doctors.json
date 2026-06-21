@@ -1,0 +1,91 @@
+[
+  {
+    "doctor_id": "BS002",
+    "name": "Trần Thị Bình",
+    "specialty": "Nội tổng hợp",
+    "phone": "0902222222",
+    "email": "",
+    "working_slots": [
+      {
+        "day_of_week": 0,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 1,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 2,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 3,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 4,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      }
+    ]
+  },
+  {
+    "doctor_id": "BS003",
+    "name": "Trịnh Nguyễn Như Quỳnh",
+    "specialty": "Tim Mạch",
+    "phone": "0123123234",
+    "email": "quynh123@gmail.com",
+    "working_slots": []
+  },
+  {
+    "doctor_id": "BS001",
+    "name": "Nguyễn Văn An",
+    "specialty": "Tim mạch",
+    "phone": "0901111111",
+    "email": "",
+    "working_slots": [
+      {
+        "day_of_week": 0,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 1,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 2,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 3,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 4,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      },
+      {
+        "day_of_week": 0,
+        "start_time": "08:00",
+        "end_time": "12:00"
+      }
+    ]
+  },
+  {
+    "doctor_id": "BS005",
+    "name": "Trần Văn Bình",
+    "specialty": "Tim mạch",
+    "phone": "0921423234",
+    "email": "",
+    "working_slots": []
+  }
+]

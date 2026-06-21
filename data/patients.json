@@ -1,0 +1,58 @@
+[
+  {
+    "patient_id": "BN001",
+    "name": "Hoàng Văn Hùng",
+    "dob": "15/03/1985",
+    "phone": "0911000001",
+    "gender": "Nam",
+    "address": "Hà Nội"
+  },
+  {
+    "patient_id": "BN007",
+    "name": "Lương Văn Bằng",
+    "dob": "12/02/2000",
+    "phone": "098912555",
+    "gender": "Nam",
+    "address": ""
+  },
+  {
+    "patient_id": "BN006",
+    "name": "Nguyễn Khánh Hà",
+    "dob": "23/07/2004",
+    "phone": "0989177832",
+    "gender": "Nữ",
+    "address": ""
+  },
+  {
+    "patient_id": "BN003",
+    "name": "Sử Hồng Hải",
+    "dob": "11/01/2005",
+    "phone": "098123234",
+    "gender": "Nam",
+    "address": "Không có"
+  },
+  {
+    "patient_id": "BN008",
+    "name": "Trần Thu Hiền",
+    "dob": "12/02/2002",
+    "phone": "0912123789",
+    "gender": "Nữ",
+    "address": ""
+  },
+  {
+    "patient_id": "BN005",
+    "name": "Trịnh Hà Linh",
+    "dob": "11/05/2004",
+    "phone": "0912321675",
+    "gender": "Nữ",
+    "address": ""
+  },
+  {
+    "patient_id": "BN002",
+    "name": "Vũ Thị Lan",
+    "dob": "22/07/1992",
+    "phone": "0911000002",
+    "gender": "Nữ",
+    "address": "TP.HCM"
+  }
+]
